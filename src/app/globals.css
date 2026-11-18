@@ -98,6 +98,77 @@ body {
   }
 }
 
+/** Brillo del logo Sigma en la línea Powered by del footer. */
+@keyframes footer-sigma-shine {
+  0%,
+  48% {
+    transform: translateX(-130%);
+  }
+  76%,
+  100% {
+    transform: translateX(130%);
+  }
+}
+
+.footer-powered-break {
+  display: none;
+}
+
+.footer-sigma-mark {
+  position: relative;
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  margin-left: 0.375rem;
+  overflow: hidden;
+  border-radius: 9999px;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.footer-sigma-mark img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 9999px;
+}
+
+.footer-sigma-shine {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.15) 38%,
+    rgba(255, 255, 255, 0.85) 50%,
+    rgba(255, 255, 255, 0.15) 62%,
+    transparent 100%
+  );
+  transform: translateX(-130%);
+  animation: footer-sigma-shine 3.2s ease-in-out infinite;
+}
+
+@media (max-width: 480px) {
+  .footer-powered {
+    padding-right: 3.5rem;
+  }
+
+  .footer-powered-break {
+    display: block;
+  }
+
+  .footer-powered-space {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-sigma-shine {
+    animation: none;
+  }
+}
+
 /**
  * Capa de vídeo a pantalla completa: promoción a compositor para menos repintado al hacer scroll.
  */

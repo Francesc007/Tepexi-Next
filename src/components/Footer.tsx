@@ -198,18 +198,24 @@ export function Footer() {
               Política de calidad
             </Link>
           </p>
-          <p>© {new Date().getFullYear()} CONCRETOS TEPEXI · TODOS LOS DERECHOS RESERVADOS.</p>
-          <p className="break-words text-xs">
+          <p className="text-[#fafaf9]">© {new Date().getFullYear()} CONCRETOS TEPEXI · TODOS LOS DERECHOS RESERVADOS.</p>
+          <p className="footer-powered break-words text-xs text-[#fafaf9]">
             Powered by{" "}
             <a
-              href="https://sigmaaiagency.com"
+              href="https://www.sigmaaiagency.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-white transition-colors hover:text-[#a5d8ff]"
+              className="font-bold text-[#f63306] no-underline hover:text-[#f63306] hover:no-underline"
             >
               Sigma AI Agency
-            </a>{" "}
-            | Automatización inteligente
+            </a>
+            <span className="footer-powered-space"> </span>
+            <br className="footer-powered-break" />
+            | Automatización Inteligente
+            <span className="footer-sigma-mark">
+              <img src="/logo Sigma.png" alt="" width={32} height={32} />
+              <span className="footer-sigma-shine" aria-hidden="true" />
+            </span>
           </p>
         </div>
       </div>
